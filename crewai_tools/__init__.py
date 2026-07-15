@@ -41,6 +41,8 @@ from .tools import (
     FirecrawlSearchTool,
     GenerateCrewaiAutomationTool,
     GithubSearchTool,
+    HlidoRecommendTool,
+    HlidoTrustCheckTool,
     HyperbrowserLoadTool,
     InvokeCrewAIAutomationTool,
     JSONSearchTool,
@@ -57,6 +59,7 @@ from .tools import (
     OxylabsAmazonSearchScraperTool,
     OxylabsGoogleSearchScraperTool,
     OxylabsUniversalScraperTool,
+    ParallelSearchTool,
     PatronusEvalTool,
     PatronusLocalEvaluatorTool,
     PatronusPredefinedCriteriaEvalTool,
@@ -94,5 +97,4 @@ from .tools import (
     YoutubeChannelSearchTool,
     YoutubeVideoSearchTool,
     ZapierActionTools,
-    ParallelSearchTool,
 )
